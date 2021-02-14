@@ -5,4 +5,4 @@
 ## Pages
 * Goals
 * TODOs
-* References
+* [References](https://github.com/ririro93/gitin/wiki/References)
